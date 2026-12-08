@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maritime.vtt-tech.com/sitemap.xml
