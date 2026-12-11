@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maritime and Logistics Risk Engine by Viscous Time Technologies: lower fuel and delay cost at the same on-time rate</title>
-<meta name="description" content="Voyage risk and recovery software for liner shipping: the full range of arrival times for a rotation, and the lowest-cost speed, port omission or call swap at every departure. Hosted 7-day trial.">
+<meta name="description" content="Voyage risk and recovery software for liner shipping: the full range of arrival times for a rotation, and the lowest-cost speed, port omission or call swap at every departure. Hosted 14-day trial.">
 <link rel="canonical" href="https://maritime.vtt-tech.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Viscous Time Technologies">
@@ -210,7 +210,7 @@ footer .credits{font-size:12.5px;color:#9FADBF}
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="https://vtt-tech.com/"><img src="viscous-time-logo.svg" alt="Viscous Time Technologies" width="123" height="32"><span class="pname">Maritime and Logistics Risk Engine</span></a>
-    <nav aria-label="Sections"><a href="#demo">Demonstration</a><a href="#what">What it does</a><a href="#how">How it works</a><a href="#benchmark">Benchmark</a><a href="#questions">Questions</a></nav>
+    <nav aria-label="Sections"><a href="#demo">Demonstration</a><a href="#what">What it does</a><a href="#how">How it works</a><a href="#live">Live voyages</a><a href="#benchmark">Benchmark</a><a href="#questions">Questions</a></nav>
     <a class="btn primary" href="#trial">Request a trial</a>
   </div>
 </header>
@@ -221,8 +221,8 @@ footer .credits{font-size:12.5px;color:#9FADBF}
     <div>
       <h1>Lower fuel and delay cost at the same on-time rate.</h1>
       <p class="promise">The Maritime and Logistics Risk Engine is decision-support software that works out every way a liner voyage can unfold, from weather and canal transits to anchorage queues, berth windows and port congestion. At every departure it recommends the lowest-cost action: the sea speed, a port omission or a call swap.</p>
-      <div class="acts"><a class="btn primary" href="#trial">Request a 7-day trial</a><a class="btn line" href="#demo">See the demonstration</a></div>
-      <p class="for">For container lines, ship operators, charterers and logistics planners. The master and the operations team keep every decision.</p>
+      <div class="acts"><a class="btn primary" href="#trial">Request a 14-day trial</a><a class="btn line" href="#demo">See the demonstration</a></div>
+      <p class="for">For container lines, ship operators, charterers and logistics planners. It works alongside your weather routing and fleet performance tools; the master and the operations team keep every decision.</p>
     </div>
     <aside class="kf" aria-label="Benchmark results">
       <p class="t">Benchmark on 336 real round trips, against typical industry practice, at the same on-time rate:</p>
@@ -296,7 +296,23 @@ footer .credits{font-size:12.5px;color:#9FADBF}
   </div>
 </section>
 
-<section class="sec" id="what">
+<section class="sec" id="fit">
+  <div class="wrap">
+    <div><h2>Where it fits</h2><p class="sidenote">Alongside the tools your team already uses.</p></div>
+    <div class="body">
+      <p>Shipping lines already run good tools for each part of a voyage, and each answers its own question:</p>
+      <dl class="facts">
+        <div><dt>Weather routing</dt><dd>Which track and speed are best for this leg, given the weather at sea?</dd></div>
+        <div><dt>Fleet performance monitoring</dt><dd>How are this ship's hull, engine and fuel use performing, and what is its carbon rating?</dd></div>
+        <div><dt>Voyage and schedule management</dt><dd>Where is each ship, what is it carrying, and when is it due?</dd></div>
+        <div><dt>Maritime and Logistics Risk Engine</dt><dd>What does today's delay cost over the rest of the rotation, and which recovery is cheapest: more speed, an omitted call or a swapped call?</dd></div>
+      </dl>
+      <p>The engine works from what those tools already tell you: the routing forecast, the noon report, the ship's position and the port news. It turns them into one decision for the next departure, with its cost and its chance of keeping the schedule. In a pilot, that advice can appear in the dashboard your team already works in.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec white" id="what">
   <div class="wrap">
     <div><h2>What it does</h2></div>
     <div class="body">
@@ -307,6 +323,7 @@ footer .credits{font-size:12.5px;color:#9FADBF}
         <li>The expected voyage cost and where the cost above plan comes from</li>
         <li>The recommended action at each departure for each level of delay: sea speed, port omission or call swap</li>
         <li>With 10 or more of your past voyages, the risk model tuned to how your ships actually run</li>
+        <li>Live voyages: new advice after each departure, position report, weather change or port event, as the voyage unfolds</li>
         <li>A PDF report for operations and management, and a JSON result for your own systems</li>
       </ul>
       <p class="note">Built for liner rotations today: container services with fixed port sequences, including canal routings and Suez closures. Other trades can be scoped on request.</p>
@@ -314,7 +331,7 @@ footer .credits{font-size:12.5px;color:#9FADBF}
   </div>
 </section>
 
-<section class="sec white" id="how">
+<section class="sec" id="how">
   <div class="wrap">
     <div><h2>How it works</h2><p class="sidenote">No installation and no integration needed for a trial.</p></div>
     <div class="body">
@@ -328,11 +345,27 @@ footer .credits{font-size:12.5px;color:#9FADBF}
   </div>
 </section>
 
+<section class="sec white" id="live">
+  <div class="wrap">
+    <div><h2>Live voyages</h2><p class="sidenote">Plans change at sea. The advice changes with them. Included in the trial.</p></div>
+    <div class="body">
+      <p>A voyage plan holds only until the first delay. Start a live voyage from your analysis and record what happens as the ship sails: departures, position reports from the noon report, weather ahead on a leg, port disruption and congestion. After each entry the engine plans the rest of the rotation again from where the ship is, within seconds.</p>
+      <ul class="plain">
+        <li>The advice for the next departure: the sea speed, or whether omitting or swapping a call now costs less than chasing the schedule</li>
+        <li>The updated chance of returning on time, the likely and bad-case return day, and the expected cost from here</li>
+        <li>A log of every entry and how the advice changed, as a PDF report and a spreadsheet file</li>
+      </ul>
+      <p><b>Connected to your systems in a pilot.</b> Your planning, noon-report or ship-tracking systems can send these updates to the engine through its API, and the advice comes back to the dashboard your team already uses.</p>
+      <p class="note">Coming soon to the trial: following a ship automatically from ship tracking (AIS). The master and the operations team keep every decision. The benchmark below measures the voyage analysis; live voyages run on the same software.</p>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="benchmark">
   <div class="wrap">
     <div><h2>Benchmark on real voyages</h2><p class="sidenote">Measured by the Viscous Time Research Team on public vessel-tracking data, December 2026.</p></div>
     <div class="body">
-      <p>We rebuilt real round trips of large container ships from public AIS position reports: 300 trans-Pacific loops and 36 Asia – North Europe loops, the latter sailed round the Cape of Good Hope. The engine was set up on earlier months and tested only on later, unseen voyages. Each round trip's actual delay was replayed for two identical ships: one following typical industry practice (keep the planned speed until the ship is a set number of hours behind schedule, then sail faster, up to 20 knots, to make up the time), the other following the engine, set to be on time at least as often. Cost counted: fuel, and ship time lost to delay.</p>
+      <p>We rebuilt real round trips of large container ships from public AIS position reports: 300 trans-Pacific loops and 36 Asia – North Europe loops, the latter sailed round the Cape of Good Hope. The engine was calibrated on earlier months and tested on later months without retuning. Each round trip's actual delay was replayed for two identical ships: one following typical industry practice (keep the planned speed until the ship is a set number of hours behind schedule, then sail faster, up to 20 knots, to make up the time), the other following the engine, set to be on time at least as often. Cost counted: fuel, and ship time lost to delay.</p>
       <table class="bm">
         <thead><tr><th>Typical practice speeds up when more than</th><th>Trans-Pacific, 300 round trips</th><th>Asia – North Europe, 36 round trips</th></tr></thead>
         <tbody>
@@ -372,7 +405,7 @@ footer .credits{font-size:12.5px;color:#9FADBF}
     <div class="body">
     <ul class="cm-list">
       <li><span class="cm-ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span><div><b>Support 24/7*</b><p>Questions and problems go straight to the engineers who built the engine, by e-mail, any day.</p></div></li>
-      <li><span class="cm-ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14.6-3M4 4.5V8h3.5"/><path d="M4 13a8 8 0 0 0 14.6 3M20 19.5V16h-3.5"/></svg></span><div><b>Updates included</b><p>Improvements and fixes to the engine come with your licence for as long as it is active. Each new version is tested on voyages it has not seen before release.</p></div></li>
+      <li><span class="cm-ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14.6-3M4 4.5V8h3.5"/><path d="M4 13a8 8 0 0 0 14.6 3M20 19.5V16h-3.5"/></svg></span><div><b>Updates included</b><p>Improvements and fixes to the engine come with your licence for as long as it is active. Before release, each new version is calibrated on past voyages and tested on later voyages without retuning.</p></div></li>
       <li><span class="cm-ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5.2c0 4.4-3 7.8-7 9.8-4-2-7-5.4-7-9.8V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><div><b>Your voyage data stays yours</b><p>Sent over an encrypted connection, used only for your analyses and never shared. Trial data is deleted when the trial ends.</p></div></li>
       <li><span class="cm-ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><div><b>Nothing to install</b><p>The engine runs on our secure servers. Your team needs only a web browser and the voyage spreadsheet.</p></div></li>
       <li><span class="cm-ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0V8zM12 16v5"/></svg></span><div><b>Results your tools can read</b><p>A PDF report for each rotation, a JSON result for your own tools, and an API to send voyages from your planning systems.</p></div></li>
@@ -385,7 +418,7 @@ footer .credits{font-size:12.5px;color:#9FADBF}
 
 <section class="sec white" id="trial">
   <div class="wrap">
-    <div><h2>Request a trial</h2><p class="sidenote">A free 7-day hosted trial for shipping companies.</p></div>
+    <div><h2>Request a trial</h2><p class="sidenote">A free 14-day hosted trial for shipping companies.</p></div>
     <div class="body">
       <p>Tell us who you are and which rotation you would like to test. We review each request and send your access key, the template and short instructions by e-mail. Pilots with a small number of operators can follow, under a mutual NDA.</p>
       <form class="req" id="req" novalidate>
@@ -413,7 +446,8 @@ footer .credits{font-size:12.5px;color:#9FADBF}
       <details><summary>Is it a weather-routing service?</summary><p>No. It works on the rotation as a whole: how delays at sea, at anchor and in port add up over the voyage, and which recovery action is cheapest at each departure. It can sit alongside your weather routing.</p></details>
       <details><summary>What data do we need?</summary><p>The port calls of one rotation, planned port stays and usual anchorage waits, the ship's speeds and fuel use, your fuel price, ship cost and lateness cost. Past voyages with planned and actual arrival times are optional and let us tune the model to your ships.</p></details>
       <details><summary>Who can see our data?</summary><p>Only the engine, to run your analysis. Files travel encrypted, each client sees only their own analyses, and trial data is deleted when the trial ends unless you ask us to keep it.</p></details>
-      <details><summary>How is it priced?</summary><p>The 7-day trial and the first pilots are free of charge. After that, a licence per fleet or per service. Ask us for current prices.</p></details>
+      <details><summary>Can it connect to our own systems?</summary><p>In a pilot, yes: your planning, noon-report or fleet systems can send voyages and live updates to the engine through its API and receive the advice back, so it appears in your own dashboard rather than only in a PDF. The trial needs no connection: you upload the template and type live updates on the trial page.</p></details>
+      <details><summary>How is it priced?</summary><p>The 14-day trial is free. For pilots and licences, ask us for current prices.</p></details>
       <details><summary>Are the voyages in the demonstration real?</summary><p>Yes. Each is a real round trip from our benchmark, rebuilt from public AIS data, and the engine-guided ship uses the engine's actual speed recommendations for that rotation. Replaying all of them gives exactly the benchmark figures. Your own figures come from your own rotation and data.</p></details>
     </div>
   </div>
