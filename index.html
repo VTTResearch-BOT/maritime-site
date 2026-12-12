@@ -109,6 +109,9 @@ h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;margin:0
 .body{max-width:70ch}
 .body > p{margin:0 0 16px}
 .sec.white{background:var(--paper)}
+.tour video{display:block;width:100%;max-width:848px;height:auto;aspect-ratio:848/478;border-radius:10px;border:1px solid var(--rule);background:#0F1A2C}
+.tour .vnote{color:var(--ink3);font-size:14px;margin-top:10px}
+
 dl.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;margin:8px 0 18px}
 @media (max-width:640px){dl.facts{grid-template-columns:1fr}}
 dl.facts dt{font-weight:600}
@@ -221,7 +224,7 @@ footer .credits{font-size:12.5px;color:#9FADBF}
     <div>
       <h1>Lower fuel and delay cost at the same on-time rate.</h1>
       <p class="promise">The Maritime and Logistics Risk Engine is decision-support software that works out every way a liner voyage can unfold, from weather and canal transits to anchorage queues, berth windows and port congestion. At every departure it recommends the lowest-cost action: the sea speed, a port omission or a call swap.</p>
-      <div class="acts"><a class="btn primary" href="#trial">Request a 14-day trial</a><a class="btn line" href="#demo">See the demonstration</a></div>
+      <div class="acts"><a class="btn primary" href="#trial">Request a 14-day trial</a><a class="btn line" href="#tour">Watch the 2-minute tour</a></div>
       <p class="for">For container lines, ship operators, charterers and logistics planners. It works alongside your weather routing and fleet performance tools; the master and the operations team keep every decision.</p>
     </div>
     <aside class="kf" aria-label="Benchmark results">
@@ -231,6 +234,19 @@ footer .credits{font-size:12.5px;color:#9FADBF}
       <div class="row"><span class="big">Same</span><span class="lbl">answer on every run: the range of outcomes is computed exactly, without random sampling</span></div>
       <p class="src">Benchmark by the Viscous Time Research Team on public vessel-tracking (AIS) data, December 2026. The saving depends on how long typical practice waits before speeding up. <a href="#benchmark">How it was measured</a></p>
     </aside>
+  </div>
+</section>
+
+<section class="sec white tour" id="tour" aria-labelledby="tour-h">
+  <div class="wrap">
+    <div><h2 id="tour-h">A two-minute tour</h2><p class="sidenote">The hosted trial from upload to live re-planning, with sound.</p></div>
+    <div class="body">
+      <video controls preload="metadata" playsinline poster="tour-poster.jpg" width="848" height="478" aria-label="Video tour of the Maritime and Logistics Risk Engine trial">
+        <source src="maritime-engine-tour.mp4" type="video/mp4">
+        Your browser cannot play this video. <a href="maritime-engine-tour.mp4">Download it (MP4, 17 MB)</a>.
+      </video>
+      <p class="vnote">Screens from the hosted trial with an example rotation; captions are on screen. The fleet view and the connection to your systems are part of a pilot.</p>
+    </div>
   </div>
 </section>
 
