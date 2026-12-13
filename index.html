@@ -404,7 +404,8 @@ footer .credits{font-size:12.5px;color:#9FADBF}
   <div class="wrap">
     <div><h2>What the report contains</h2></div>
     <div class="body">
-      <p><a class="btn line" href="sample_voyage_report.pdf">Open the sample report (PDF)</a></p>
+      <p>The sample report is sent by e-mail on request to fleet, operations and finance managers. It is a full report for an example rotation, the same as a client receives.</p>
+      <p><a class="btn line" href="#trial" data-want="The sample report">Request the sample report</a></p>
       <ul class="plain">
         <li>Savings against current practice: per voyage, per ship per year and in fuel, with a side-by-side comparison</li>
         <li>Voyage risk with the recommended actions: on-time probability, return days, expected cost and its sources</li>
@@ -438,6 +439,7 @@ footer .credits{font-size:12.5px;color:#9FADBF}
     <div class="body">
       <p>Tell us who you are and which rotation you would like to test. We review each request and send your access key, the template and short instructions by e-mail. Pilots with a small number of operators can follow, under a mutual NDA.</p>
       <form class="req" id="req" novalidate>
+        <label class="full">I would like<select name="want"><option>A 14-day trial</option><option>The sample report</option><option>Both</option></select></label>
         <label>Company<input name="company" required autocomplete="organization"></label>
         <label>Your name<input name="name" required autocomplete="name"></label>
         <label>Job title<input name="title" autocomplete="organization-title"></label>
@@ -662,11 +664,15 @@ const D = {"TP":{"deltas":[74.18399999999986,82.39199999999983,84.81599999999997
   $('req').addEventListener('submit', e => {
     e.preventDefault(); const f = e.target, v = n => (f.elements[n].value || '').trim();
     if (!v('company') || !v('name') || !/^\S+@\S+\.\S+$/.test(v('email')) || !f.elements.ok.checked) { $('done').hidden = false; $('done').style.color = 'var(--bad)'; $('done').textContent = 'Please give your company, name and work e-mail, and tick the box.'; return; }
-    const body = ['Trial request: Maritime and Logistics Risk Engine', '', 'Company: ' + v('company'), 'Name: ' + v('name'), 'Job title: ' + v('title'), 'Work e-mail: ' + v('email'),
+    const want = v('want') || 'A 14-day trial';
+    const what = want === 'The sample report' ? 'Sample report request' : (want === 'Both' ? 'Trial and sample report request' : 'Trial request');
+    const body = [what + ': Maritime and Logistics Risk Engine', '', 'I would like: ' + want, 'Company: ' + v('company'), 'Name: ' + v('name'), 'Job title: ' + v('title'), 'Work e-mail: ' + v('email'),
       'Country: ' + v('country'), 'Fleet size: ' + v('fleet'), 'Rotation or trade to test: ' + v('route'), '', v('msg'), '', 'I agree that Viscous Time Technologies may contact me about this request.'].join('\n');
-    location.href = 'mailto:info.maritime@vtt-tech.com?subject=' + encodeURIComponent('Trial request: ' + v('company')) + '&body=' + encodeURIComponent(body);
+    location.href = 'mailto:info.maritime@vtt-tech.com?subject=' + encodeURIComponent(what + ': ' + v('company')) + '&body=' + encodeURIComponent(body);
     $('done').hidden = false; $('done').style.color = ''; $('done').textContent = 'Thank you. If your e-mail program did not open, please write to info.maritime@vtt-tech.com.';
   });
+  // "Request the sample report" fills in the request form
+  document.querySelectorAll('[data-want]').forEach(a => a.addEventListener('click', () => { const s = $('req').elements.want; if (s) s.value = a.dataset.want; }));
   window.__SIM_TEST = (lane, X) => { const Ln = D[lane], c = Ln.choices.find(q => q.X === X); return Ln.deltas.map(d => replay(Ln, d, cpRule(Ln, X)).cost - replay(Ln, d, engRule(Ln, c.pen)).cost); };
   reset();
 })();
