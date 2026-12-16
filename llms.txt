@@ -1,0 +1,30 @@
+# Maritime and Logistics Risk Engine by Viscous Time Technologies
+
+> Decision-support software for liner shipping voyages. It models the full range of outcomes for a rotation and recommends the lowest-cost action at each departure: sea speed, a port omission or a call swap.
+
+## What it does
+
+- Models how weather, canal transits, anchorage queues, berth windows and port congestion can affect a liner voyage, computing the range of outcomes exactly, without random sampling.
+- Recommends, at each departure and for each level of delay, the sea speed, or whether a port omission or call swap is cheaper.
+- Reports the saving against current practice at the same on-time rate, per voyage and per ship per year, with the chance of an on-time return, likely and bad-case return days, and expected voyage cost.
+- Re-plans live voyages after departures, position reports, weather changes and port events. Results come as a PDF report and JSON, with an API.
+- Works alongside existing weather routing, fleet performance and voyage management tools. It does not steer the ship; the master and operations team make the decisions.
+- Built for liner rotations with fixed port sequences; other trades can be scoped on request.
+
+## Who it is for
+
+Container lines, ship operators, charterers and logistics planners.
+
+## Validated results (Viscous Time Research Team benchmark, December 2026)
+
+- Trans-Pacific rotations: up to 4.4% lower fuel and delay cost (USD 57,000-122,000 per round trip, up to about USD 0.9 million per ship per year).
+- Asia-North Europe rotations: up to 4.2% lower fuel and delay cost (USD 53,000-251,000 per round trip, up to about USD 0.9 million per ship per year), from a smaller set of voyages.
+- Method: 336 real round trips rebuilt from public AIS vessel-tracking data, replayed twice with the same delays, once following typical industry practice and once following the engine. Calibrated on earlier months and tested on later months without retuning.
+
+## Trial and contact
+
+- Free 14-day hosted trial for shipping companies, with no installation or integration. Trial data is deleted when the trial ends.
+- Pilots with a small number of operators; licence and pilot prices on request.
+- Product page: https://maritime.vtt-tech.com/
+- Company: https://vtt-tech.com/
+- Contact: info.maritime@vtt-tech.com
