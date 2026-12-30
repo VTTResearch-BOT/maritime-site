@@ -26,6 +26,7 @@ Container lines, ship operators, charterers and logistics planners.
 - Free 14-day hosted trial for shipping companies, with no installation or integration. Trial data is deleted when the trial ends.
 - Pilots with a small number of operators; licence and pilot prices on request.
 - Product page: https://maritime.vtt-tech.com/
+- Video, under two minutes: https://maritime.vtt-tech.com/Maritime_Risk_Engine_Demo.mp4
 - Company: https://vtt-tech.com/
 - Contact: info.maritime@vtt-tech.com
 
